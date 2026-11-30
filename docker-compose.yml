@@ -14,13 +14,13 @@ services:
       dockerfile: Docker.file
     container_name: meas_bunthorng_server
     ports:
-      - "8149:8169"      
+      - "8149:8149"      
 
   client:
     build:
       context: ./Cilent
       dockerfile: Docker.file
-    container_name: client_meas_bunthorng_e20221268
+    container_name: client_meas_bunthorng_e20221248
     ports:
       - "8148:80"
 
