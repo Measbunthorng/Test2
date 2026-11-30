@@ -7,13 +7,13 @@ services:
     build: ./admin
     container_name: admin-e20221348
     ports:
-      - "8137:80"
+      - "8147:80"
 
   client:
     build: ./client
     container_name: client-e20221348
     ports:
-      - "8138:80"
+      - "8148:80"
 
 
   
