@@ -1,27 +1,18 @@
 
 name: meas_bunthorng
-services:
+services: 
+
   admin:
-    build:
-      context: ./Admin
-      dockerfile: Docker.file
-    container_name: admin_meas_bunthorng_e20221348
+    build: ./admin
+    container_name: admin-e20221348
     ports:
       - "8147:80"
-  server:
-    build:
-      context: ./Server/api
-      dockerfile: Docker.file
-    container_name: meas_bunthorng_server
-    ports:
-      - "8149:8149"      
 
   client:
-    build:
-      context: ./Cilent
-      dockerfile: Docker.file
-    container_name: client_meas_bunthorng_e20221248
+    build: ./client
+    container_name: client-e20221348
     ports:
       - "8148:80"
+
 
   
