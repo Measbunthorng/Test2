@@ -12,7 +12,7 @@ services:
     build: ./client
     container_name: client-e20221348
     ports:
-      - "8148:80"
+      - "8149:80"
 
 
   
