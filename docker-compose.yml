@@ -1,20 +1,19 @@
 name: network
 
-services:
+name: meas_bunthorng
+services: 
+
   admin:
-    build:
-      context: ./admin
-      dockerfile: Dockerfile
-    container_name: admin
+    build: ./admin
+    container_name: admin-e20221348
     ports:
-      - "8047:80"
+      - "8137:80"
 
   client:
-    build:
-      context: ./client
-      dockerfile: Dockerfile
-    container_name: client
+    build: ./client
+    container_name: client-e20221348
     ports:
-      - "8048:80"
+      - "8138:80"
+
 
   
